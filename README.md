@@ -7,7 +7,7 @@
 
 > Artemis Financial is a consulting company that develops individualized financial plans for customers. They needed to modernize their operations with enhanced software security, specifically by adding a file verification step to ensure secure communications using checksums during data transfers.
 
-**What did you do well when you found your client’s software security vulnerabilities? Why is it important to code securely? What value does software security add to a company’s overall well being?**
+### **What did you do well when you found your client’s software security vulnerabilities? Why is it important to code securely? What value does software security add to a company’s overall well being?**
 
 > I successfully identified and addressed software security vulnerabilities by implementing encryption and secure communication protocols. Coding securely is particularly important to prevent data breaches and maintain client trust. Enhanced security contributes to the company's overall well being by protecting sensitive information and reducing legal and financial risks.
 
